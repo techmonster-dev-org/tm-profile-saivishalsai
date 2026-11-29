@@ -63,7 +63,7 @@
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
 | Build a small scheduling/age calculator to master datetime, timedelta, parsing/formatting, and the critical difference between naive and timezone-aware datetimes. | ⬜ Not started | ⚠️ Unverified | 2026-11-29 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/63) |
-| Run external commands with subprocess and interact with the environment via os/shutil, learning safe argument passing, capturing output, exit codes, and avoiding shell-injection. | ⬜ Not started | — | — | — |
+| Run external commands with subprocess and interact with the environment via os/shutil, learning safe argument passing, capturing output, exit codes, and avoiding shell-injection. | ⬜ Not started | ⚠️ Unverified | 2026-11-29 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/66) |
 | Write custom context managers with both __enter__/__exit__ and contextlib.contextmanager (a timer, a temporary-directory, a DB-like transaction) to master guaranteed setup/teardown. | ⬜ Not started | ❌ Failed | 2026-11-28 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/61) |
 | Build a file-organizing tool using pathlib to read, write, move, and inspect files and directories the modern way, learning paths, encodings, and safe I/O. | ⬜ Not started | ⚠️ Unverified | 2026-11-28 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/60) |
 | Replace print debugging with the logging module: levels, loggers, handlers, formatters, and writing to console and file with structured output. | ⬜ Not started | ⚠️ Unverified | 2026-11-29 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/65) |
@@ -82,7 +82,7 @@
 | Use pytest fixtures for reusable setup/teardown and parametrize to run one test across many inputs, keeping tests DRY and thorough. | ⬜ Not started | — | — | — |
 | Measure performance with timeit and cProfile, find the real bottleneck, and optimize it with data-driven changes (better algorithms/data structures, caching), avoiding premature optimization. | ⬜ Not started | — | — | — |
 | Use ThreadPoolExecutor and ProcessPoolExecutor for a unified, high-level pool API, learning futures, executor.map, as_completed, and choosing the right pool. | ⬜ Not started | — | — | — |
-| Speed up I/O-bound work with threads and learn why the GIL means threads help I/O but not CPU-bound code, plus thread safety with locks. | ⬜ Not started | — | — | — |
+| Speed up I/O-bound work with threads and learn why the GIL means threads help I/O but not CPU-bound code, plus thread safety with locks. | ⬜ Not started | ❌ Failed | 2026-11-29 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/67) |
 
 ---
 *Machine-readable proof with commit SHA anchors: [verified-record.json](./verified-record.json)*
