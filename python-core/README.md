@@ -4,7 +4,7 @@
 
 ## Progress
 
-[░░░░░░░░░░░░░░░░░░░░] 0%   (0 of 48 projects completed)
+[░░░░░░░░░░░░░░░░░░░░] 2%   (1 of 48 projects completed)
 
 ## Language Fundamentals
 
@@ -26,11 +26,11 @@
 |---|---|---|---|---|
 | Solve real problems with itertools (chain, islice, groupby, count, cycle, combinations, permutations, accumulate) to learn efficient, lazy iteration patterns. | ⬜ Not started | ❌ Failed | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/39) |
 | Build a CSV row transformer to master tuple/dict unpacking, starred assignment, zip, enumerate, and dict merging — the idioms that make Python code concise. | ⏳ Needs work | ⚠️ Unverified | 2026-12-06 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/84) |
-| Build configurable function factories and pipelines to master closures, functions as values, higher-order functions, and lambda — the foundation under decorators and callbacks. | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/37) |
+| Build configurable function factories and pipelines to master closures, functions as values, higher-order functions, and lambda — the foundation under decorators and callbacks. | ⏳ Needs work | ✅ Verified | 2026-12-06 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/87) |
 | Model structured records with dataclasses (mutable, frozen, with defaults and methods), Enums for fixed choices, and NamedTuple for lightweight immutable records. | ⬜ Not started | ❌ Failed | 2026-11-24 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/41) |
-| Build timing, caching, and retry decorators to learn how functions wrap other functions, why functools.wraps matters, and how decorators with arguments work. | ⬜ Not started | ❌ Failed | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/36) |
+| Build timing, caching, and retry decorators to learn how functions wrap other functions, why functools.wraps matters, and how decorators with arguments work. | ⏳ Needs work | ✅ Verified | 2026-12-06 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/86) |
 | Build a lazy log-file reader and number streams using the iterator protocol and generator functions with yield, learning lazy evaluation and memory efficiency. | ⏳ Needs work | ⚠️ Unverified | 2026-12-06 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/85) |
-| Process data with map, filter, functools.reduce, functools.partial, and the operator module — and learn when these beat a comprehension and when they don't. | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/38) |
+| Process data with map, filter, functools.reduce, functools.partial, and the operator module — and learn when these beat a comprehension and when they don't. | ✅ Pass | ✅ Verified | 2026-12-06 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/88) |
 | Add complete type hints to a small module and verify them with mypy: built-in generics, Optional/Union, type aliases, Protocols, and Generics. | ⬜ Not started | ⚠️ Unverified | 2026-11-23 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/40) |
 
 ## Object-Oriented Python & Design
