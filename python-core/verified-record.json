@@ -51,9 +51,9 @@
     "Object-Oriented Python & Design",
     "Idiomatic & Functional Python"
   ],
-  "generatedAt": "2026-12-09T00:18:34.4985815Z",
+  "generatedAt": "2026-12-09T00:28:55.5902643Z",
   "verifiedBy": "techmonster-dev",
-  "progressPct": 4,
+  "progressPct": 8,
   "status": "on-track",
   "projects": [
     {
@@ -65,6 +65,26 @@
       "reviewedAt": "2026-12-09T00:15:15.525815Z",
       "commitAnchor": "620227af603b9c10aa375685520ce2e5d74d1b50",
       "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/94"
+    },
+    {
+      "project": "Build a searchable contact book to master dictionaries (key/value lookup), sets (uniqueness and membership), and why hashing makes them fast.",
+      "phase": "phase-1-fundamentals",
+      "phaseTitle": "Language Fundamentals",
+      "score": "pass",
+      "understanding": "verified",
+      "reviewedAt": "2026-12-09T00:25:29.6069023Z",
+      "commitAnchor": "620227af603b9c10aa375685520ce2e5d74d1b50",
+      "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/97"
+    },
+    {
+      "project": "Implement classic exercises (FizzBuzz, a multiplication table, a simple text menu with match/case, and prime detection) to master conditionals, loops, and structural pattern matching.",
+      "phase": "phase-1-fundamentals",
+      "phaseTitle": "Language Fundamentals",
+      "score": "pass",
+      "understanding": "verified",
+      "reviewedAt": "2026-12-09T00:27:07.259269Z",
+      "commitAnchor": "620227af603b9c10aa375685520ce2e5d74d1b50",
+      "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/98"
     },
     {
       "project": "Process data with map, filter, functools.reduce, functools.partial, and the operator module — and learn when these beat a comprehension and when they don't.",
