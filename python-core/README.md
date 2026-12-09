@@ -4,20 +4,20 @@
 
 ## Progress
 
-[█░░░░░░░░░░░░░░░░░░░] 4%   (2 of 48 projects completed)
+[██░░░░░░░░░░░░░░░░░░] 8%   (4 of 48 projects completed)
 
 ## Language Fundamentals
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
 | Build a reusable validation layer with custom exceptions to master try/except/else/finally, exception hierarchy, raising and chaining, and the EAFP vs LBYL styles. | ⏳ Needs work | ✅ Verified | 2026-12-05 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/82) |
-| Implement classic exercises (FizzBuzz, a multiplication table, a simple text menu with match/case, and prime detection) to master conditionals, loops, and structural pattern matching. | ⏳ Needs work | ⚠️ Unverified | 2026-12-05 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/81) |
+| Implement classic exercises (FizzBuzz, a multiplication table, a simple text menu with match/case, and prime detection) to master conditionals, loops, and structural pattern matching. | ✅ Pass | ✅ Verified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/98) |
 | Build a guess-the-number game with hints, attempt limits, and replay to master numbers, the random module, comparison operators, and while loops. | ⏳ Needs work | ⚠️ Unverified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/96) |
-| Build a small statistics toolkit to master function parameters, default arguments, *args/**kwargs, multiple return values, scope, and the mutable-default-argument trap. | ⏳ Needs work | ⚠️ Unverified | 2026-12-06 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/83) |
+| Build a small statistics toolkit to master function parameters, default arguments, *args/**kwargs, multiple return values, scope, and the mutable-default-argument trap. | ⏳ Needs work | ⚠️ Unverified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/99) |
 | Build an in-memory to-do manager with add/list/complete/remove to master Python lists, tuples, indexing, iteration, and mutation vs immutability. | ⏳ Needs work | ✅ Verified | 2026-12-05 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/78) |
 | Build an interactive command-line unit converter to learn Python's core types, type conversion, functions, conditionals, loops, and exception handling. | ✅ Pass | ✅ Verified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/94) |
 | Clean a messy list of records using list, dict, and set comprehensions, learning when a comprehension improves clarity and when it hurts it. | ⏳ Needs work | ⚠️ Unverified | 2026-12-05 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/80) |
-| Build a searchable contact book to master dictionaries (key/value lookup), sets (uniqueness and membership), and why hashing makes them fast. | ⏳ Needs work | ⚠️ Unverified | 2026-12-05 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/79) |
+| Build a searchable contact book to master dictionaries (key/value lookup), sets (uniqueness and membership), and why hashing makes them fast. | ✅ Pass | ✅ Verified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/97) |
 | Build a small library of text utilities (slugify, word count, title-case, reverse, palindrome check) to master Python strings, slicing, methods, and f-string formatting. | ⏳ Needs work | ⚠️ Unverified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/95) |
 
 ## Idiomatic & Functional Python
