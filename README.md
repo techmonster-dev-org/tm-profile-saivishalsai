@@ -6,7 +6,7 @@
 
 | Track | Progress | Status | Detail |
 |---|---|---|---|
-| Python Core (Beginner to Advanced) | [█░░░░░░░░░░░░░░] 4% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
+| Python Core (Beginner to Advanced) | [█░░░░░░░░░░░░░░] 8% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
 | Frontend Engineering | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./frontend/README.md) |
 | Frontend Advanced — Next.js | [░░░░░░░░░░░░░░░] 0% | 🟡 Needs a Nudge | [→ Full breakdown](./frontend-advanced/README.md) |
 | C & Systems Programming (Zero to the Kernel) | [█████░░░░░░░░░░] 35% | 🔵 On Track | [→ Full breakdown](./c-systems/README.md) |
@@ -17,11 +17,11 @@
 
 | Track | Project | Reviewed | |
 |---|---|---|---|
+| Python Core (Beginner to Advanced) | Implement classic exercises (FizzBuzz, a multiplication table, a simple text menu with match/case, and prime detection) to master conditionals, loops, and structural pattern matching. | 2026-12-09 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/98) |
+| Python Core (Beginner to Advanced) | Build a searchable contact book to master dictionaries (key/value lookup), sets (uniqueness and membership), and why hashing makes them fast. | 2026-12-09 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/97) |
 | Python Core (Beginner to Advanced) | Build an interactive command-line unit converter to learn Python's core types, type conversion, functions, conditionals, loops, and exception handling. | 2026-12-09 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/94) |
 | Python Core (Beginner to Advanced) | Process data with map, filter, functools.reduce, functools.partial, and the operator module — and learn when these beat a comprehension and when they don't. | 2026-12-06 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/88) |
 | C & Systems Programming (Zero to the Kernel) | Build type-erased C functions using void* pointers, memcpy for element copying, and comparator/printer callbacks — the model behind qsort, bsearch, and every C container library. | 2026-11-15 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-c-systems/issues/104) |
-| C & Systems Programming (Zero to the Kernel) | Master C's if/else, switch with fallthrough, all three loop forms, break/continue, and the kernel-style goto cleanup ladder — the control flow patterns found in the Linux kernel, git, nginx, and SQLite. | 2026-11-15 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-c-systems/issues/102) |
-| C & Systems Programming (Zero to the Kernel) | Master C's arithmetic, comparison, logical, and bitwise operators, understand operator precedence traps, and implement the set/test/clear/toggle bit-manipulation patterns used in every device driver and systems library. | 2026-11-15 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-c-systems/issues/100) |
 
 ## How This Profile Is Verified
 
