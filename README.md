@@ -6,7 +6,7 @@
 
 | Track | Progress | Status | Detail |
 |---|---|---|---|
-| Python Core (Beginner to Advanced) | [██░░░░░░░░░░░░░] 10% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
+| Python Core (Beginner to Advanced) | [██░░░░░░░░░░░░░] 12% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
 | Frontend Engineering | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./frontend/README.md) |
 | Frontend Advanced — Next.js | [░░░░░░░░░░░░░░░] 0% | 🟡 Needs a Nudge | [→ Full breakdown](./frontend-advanced/README.md) |
 | C & Systems Programming (Zero to the Kernel) | [█████░░░░░░░░░░] 35% | 🔵 On Track | [→ Full breakdown](./c-systems/README.md) |
@@ -17,11 +17,11 @@
 
 | Track | Project | Reviewed | |
 |---|---|---|---|
+| Python Core (Beginner to Advanced) | Solve real problems with itertools (chain, islice, groupby, count, cycle, combinations, permutations, accumulate) to learn efficient, lazy iteration patterns. | 2026-12-10 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/104) |
 | Python Core (Beginner to Advanced) | Build timing, caching, and retry decorators to learn how functions wrap other functions, why functools.wraps matters, and how decorators with arguments work. | 2026-12-10 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/102) |
 | Python Core (Beginner to Advanced) | Implement classic exercises (FizzBuzz, a multiplication table, a simple text menu with match/case, and prime detection) to master conditionals, loops, and structural pattern matching. | 2026-12-09 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/98) |
 | Python Core (Beginner to Advanced) | Build a searchable contact book to master dictionaries (key/value lookup), sets (uniqueness and membership), and why hashing makes them fast. | 2026-12-09 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/97) |
 | Python Core (Beginner to Advanced) | Build an interactive command-line unit converter to learn Python's core types, type conversion, functions, conditionals, loops, and exception handling. | 2026-12-09 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/94) |
-| Python Core (Beginner to Advanced) | Process data with map, filter, functools.reduce, functools.partial, and the operator module — and learn when these beat a comprehension and when they don't. | 2026-12-06 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/88) |
 
 ## How This Profile Is Verified
 
