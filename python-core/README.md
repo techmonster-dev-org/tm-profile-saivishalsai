@@ -4,7 +4,7 @@
 
 ## Progress
 
-[███░░░░░░░░░░░░░░░░░] 15%   (7 of 48 projects completed)
+[███░░░░░░░░░░░░░░░░░] 17%   (8 of 48 projects completed)
 
 ## Language Fundamentals
 
@@ -27,7 +27,7 @@
 | Process data with map, filter, functools.reduce, functools.partial, and the operator module — and learn when these beat a comprehension and when they don't. | ✅ Pass | ✅ Verified | 2026-12-06 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/88) |
 | Add complete type hints to a small module and verify them with mypy: built-in generics, Optional/Union, type aliases, Protocols, and Generics. | ⏳ Needs work | ⚠️ Unverified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/105) |
 | Build a CSV row transformer to master tuple/dict unpacking, starred assignment, zip, enumerate, and dict merging — the idioms that make Python code concise. | ⏳ Needs work | ⚠️ Unverified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/100) |
-| Model structured records with dataclasses (mutable, frozen, with defaults and methods), Enums for fixed choices, and NamedTuple for lightweight immutable records. | ⏳ Needs work | ✅ Verified | 2026-12-07 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/91) |
+| Model structured records with dataclasses (mutable, frozen, with defaults and methods), Enums for fixed choices, and NamedTuple for lightweight immutable records. | ⏳ Needs work | ⚠️ Unverified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/109) |
 | Solve real problems with itertools (chain, islice, groupby, count, cycle, combinations, permutations, accumulate) to learn efficient, lazy iteration patterns. | ✅ Pass | ✅ Verified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/104) |
 | Build a lazy log-file reader and number streams using the iterator protocol and generator functions with yield, learning lazy evaluation and memory efficiency. | ⏳ Needs work | ⚠️ Unverified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/101) |
 | Build timing, caching, and retry decorators to learn how functions wrap other functions, why functools.wraps matters, and how decorators with arguments work. | ✅ Pass | ✅ Verified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/102) |
@@ -40,11 +40,11 @@
 | Define a payment-processor interface with abc.ABC and @abstractmethod so subclasses are forced to implement required methods, learning interface-based design. | ⬜ Not started | ⚠️ Unverified | 2026-11-25 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/47) |
 | Implement Strategy, Factory, and a Pythonic Singleton/registry, learning how Python's first-class functions and modules simplify classic OO patterns. | ⬜ Not started | ⚠️ Unverified | 2026-11-25 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/50) |
 | Use @property, setters, and computed attributes to enforce invariants and expose a clean interface, learning Python's convention-based encapsulation. | ⬜ Not started | ⚠️ Unverified | 2026-11-24 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/46) |
-| Model a bank account with classes to learn __init__, instance vs class attributes, methods, and the role of self. | ⏳ Needs work | ⚠️ Unverified | 2026-12-07 | — |
+| Model a bank account with classes to learn __init__, instance vs class attributes, methods, and the role of self. | ✅ Pass | ✅ Verified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/110) |
 | Model a shape hierarchy to learn inheritance, method overriding, super(), and how Python resolves methods across multiple base classes (the MRO). | ⏳ Needs work | ⚠️ Unverified | 2026-12-07 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/93) |
 | Add alternative constructors and utility methods to a Date/Color class to learn @classmethod, @staticmethod, and how they differ from instance methods. | ⬜ Not started | ❌ Failed | 2026-11-25 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/48) |
 | Model a Car built from an Engine, Wheels, and a Logger to learn composition, delegation, and dependency injection — and when they beat inheritance. | ⬜ Not started | ⚠️ Unverified | 2026-11-25 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/49) |
-| Build a Vector and a Money class implementing __repr__/__str__, __eq__/__hash__, __add__, comparison, and __len__ to learn how Python's data model makes objects behave like built-ins. | ⏳ Needs work | ⚠️ Unverified | 2026-12-07 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/92) |
+| Build a Vector and a Money class implementing __repr__/__str__, __eq__/__hash__, __add__, comparison, and __len__ to learn how Python's data model makes objects behave like built-ins. | ⏳ Needs work | ⚠️ Unverified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/111) |
 
 ## Modules, Packaging & Environments
 
