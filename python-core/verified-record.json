@@ -51,9 +51,9 @@
     "Object-Oriented Python & Design",
     "Idiomatic & Functional Python"
   ],
-  "generatedAt": "2026-12-11T00:19:08.6522362Z",
+  "generatedAt": "2026-12-11T00:29:41.7513991Z",
   "verifiedBy": "techmonster-dev",
-  "progressPct": 15,
+  "progressPct": 17,
   "status": "on-track",
   "projects": [
     {
@@ -125,6 +125,16 @@
       "reviewedAt": "2026-12-10T00:27:14.8824837Z",
       "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
       "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/104"
+    },
+    {
+      "project": "Model a bank account with classes to learn __init__, instance vs class attributes, methods, and the role of self.",
+      "phase": "phase-3-oop-design",
+      "phaseTitle": "Object-Oriented Python & Design",
+      "score": "pass",
+      "understanding": "verified",
+      "reviewedAt": "2026-12-11T00:27:48.7700699Z",
+      "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
+      "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/110"
     }
   ]
 }
