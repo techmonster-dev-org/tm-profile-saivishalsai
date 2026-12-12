@@ -6,7 +6,7 @@
 
 | Track | Progress | Status | Detail |
 |---|---|---|---|
-| Python Core (Beginner to Advanced) | [███░░░░░░░░░░░░] 17% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
+| Python Core (Beginner to Advanced) | [███░░░░░░░░░░░░] 21% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
 | Frontend Engineering | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./frontend/README.md) |
 | Frontend Advanced — Next.js | [░░░░░░░░░░░░░░░] 0% | 🟡 Needs a Nudge | [→ Full breakdown](./frontend-advanced/README.md) |
 | C & Systems Programming (Zero to the Kernel) | [█████░░░░░░░░░░] 35% | 🔵 On Track | [→ Full breakdown](./c-systems/README.md) |
@@ -17,11 +17,11 @@
 
 | Track | Project | Reviewed | |
 |---|---|---|---|
+| Python Core (Beginner to Advanced) | Implement Strategy, Factory, and a Pythonic Singleton/registry, learning how Python's first-class functions and modules simplify classic OO patterns. | 2026-12-12 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/117) |
+| Python Core (Beginner to Advanced) | Model a Car built from an Engine, Wheels, and a Logger to learn composition, delegation, and dependency injection — and when they beat inheritance. | 2026-12-12 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/115) |
 | Python Core (Beginner to Advanced) | Model a bank account with classes to learn __init__, instance vs class attributes, methods, and the role of self. | 2026-12-11 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/110) |
 | Python Core (Beginner to Advanced) | Build an in-memory to-do manager with add/list/complete/remove to master Python lists, tuples, indexing, iteration, and mutation vs immutability. | 2026-12-11 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/106) |
 | Python Core (Beginner to Advanced) | Solve real problems with itertools (chain, islice, groupby, count, cycle, combinations, permutations, accumulate) to learn efficient, lazy iteration patterns. | 2026-12-10 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/104) |
-| Python Core (Beginner to Advanced) | Build timing, caching, and retry decorators to learn how functions wrap other functions, why functools.wraps matters, and how decorators with arguments work. | 2026-12-10 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/102) |
-| Python Core (Beginner to Advanced) | Implement classic exercises (FizzBuzz, a multiplication table, a simple text menu with match/case, and prime detection) to master conditionals, loops, and structural pattern matching. | 2026-12-09 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/98) |
 
 ## How This Profile Is Verified
 
