@@ -51,9 +51,9 @@
     "Concurrency, Performance & Testing",
     "Language Fundamentals"
   ],
-  "generatedAt": "2026-12-12T00:25:34.2780857Z",
+  "generatedAt": "2026-12-12T00:37:05.6368921Z",
   "verifiedBy": "techmonster-dev",
-  "progressPct": 17,
+  "progressPct": 21,
   "status": "on-track",
   "projects": [
     {
@@ -135,6 +135,26 @@
       "reviewedAt": "2026-12-11T00:27:48.7700699Z",
       "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
       "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/110"
+    },
+    {
+      "project": "Model a Car built from an Engine, Wheels, and a Logger to learn composition, delegation, and dependency injection — and when they beat inheritance.",
+      "phase": "phase-3-oop-design",
+      "phaseTitle": "Object-Oriented Python & Design",
+      "score": "pass",
+      "understanding": "verified",
+      "reviewedAt": "2026-12-12T00:34:32.6751408Z",
+      "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
+      "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/115"
+    },
+    {
+      "project": "Implement Strategy, Factory, and a Pythonic Singleton/registry, learning how Python's first-class functions and modules simplify classic OO patterns.",
+      "phase": "phase-3-oop-design",
+      "phaseTitle": "Object-Oriented Python & Design",
+      "score": "pass",
+      "understanding": "verified",
+      "reviewedAt": "2026-12-12T00:36:55.1445969Z",
+      "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
+      "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/117"
     }
   ]
 }
