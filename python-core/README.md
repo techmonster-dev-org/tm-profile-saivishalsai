@@ -4,7 +4,7 @@
 
 ## Progress
 
-[█████░░░░░░░░░░░░░░░] 25%   (12 of 48 projects completed)
+[█████░░░░░░░░░░░░░░░] 27%   (13 of 48 projects completed)
 
 ## Language Fundamentals
 
@@ -50,11 +50,11 @@
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Publish your package to TestPyPI with twine, then install it back with pip — the full release loop, practiced safely on the test index. | ⬜ Not started | ❌ Failed | 2026-11-26 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/56) |
-| Write a pyproject.toml, build a wheel and sdist, and install your package locally (editable) — the modern, standardized way to package Python. | ⬜ Not started | ⚠️ Unverified | 2026-11-26 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/55) |
+| Publish your package to TestPyPI with twine, then install it back with pip — the full release loop, practiced safely on the test index. | ⏳ Needs work | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/122) |
+| Write a pyproject.toml, build a wheel and sdist, and install your package locally (editable) — the modern, standardized way to package Python. | ✅ Pass | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/121) |
 | Split a script into multiple modules and learn how Python's import system works: import vs from-import, absolute vs relative imports, __name__, and how sys.path resolves modules. | ✅ Pass | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/118) |
 | Turn your package into an installable command-line tool using project.scripts entry points and argparse, so users can run it by name after pip install. | ⬜ Not started | ⚠️ Unverified | 2026-11-28 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/58) |
-| Use a modern tool (uv or Poetry) to resolve, lock, and reproduce dependencies, learning version constraints, lockfiles, and how dependency resolution handles conflicts. | ⬜ Not started | ⚠️ Unverified | 2026-11-28 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/57) |
+| Use a modern tool (uv or Poetry) to resolve, lock, and reproduce dependencies, learning version constraints, lockfiles, and how dependency resolution handles conflicts. | ⏳ Needs work | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/123) |
 | Create isolated environments with venv, install and pin dependencies with pip and requirements.txt, and learn why isolation and reproducibility matter. | ⏳ Needs work | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/120) |
 | Organize modules into an installable package with a src layout, __init__.py, and a clean public API, learning how real Python projects are structured. | ✅ Pass | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/119) |
 
