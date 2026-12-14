@@ -51,9 +51,9 @@
     "Concurrency, Performance & Testing",
     "Object-Oriented Python & Design"
   ],
-  "generatedAt": "2026-12-14T00:20:45.8450586Z",
+  "generatedAt": "2026-12-14T00:34:48.7533626Z",
   "verifiedBy": "techmonster-dev",
-  "progressPct": 29,
+  "progressPct": 31,
   "status": "on-track",
   "projects": [
     {
@@ -195,6 +195,16 @@
       "reviewedAt": "2026-12-14T00:17:58.789894Z",
       "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
       "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/124"
+    },
+    {
+      "project": "Read, write, and convert between JSON and CSV with the standard library, handling nested data, types, and the quirks of each format.",
+      "phase": "phase-5-stdlib-io",
+      "phaseTitle": "Standard Library & I/O",
+      "score": "pass",
+      "understanding": "verified",
+      "reviewedAt": "2026-12-14T00:33:17.3202613Z",
+      "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
+      "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/126"
     }
   ]
 }
