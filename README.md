@@ -1,12 +1,12 @@
 # saivishalsai — Verified Developer Profile
 
-> Certified by TechMonster · Profile updated 2026-12-13
+> Certified by TechMonster · Profile updated 2026-12-14
 
 ## Tracks
 
 | Track | Progress | Status | Detail |
 |---|---|---|---|
-| Python Core (Beginner to Advanced) | [████░░░░░░░░░░░] 27% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
+| Python Core (Beginner to Advanced) | [████░░░░░░░░░░░] 29% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
 | Frontend Engineering | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./frontend/README.md) |
 | Frontend Advanced — Next.js | [░░░░░░░░░░░░░░░] 0% | 🟡 Needs a Nudge | [→ Full breakdown](./frontend-advanced/README.md) |
 | C & Systems Programming (Zero to the Kernel) | [█████░░░░░░░░░░] 35% | 🔵 On Track | [→ Full breakdown](./c-systems/README.md) |
@@ -17,11 +17,11 @@
 
 | Track | Project | Reviewed | |
 |---|---|---|---|
+| Python Core (Beginner to Advanced) | Turn your package into an installable command-line tool using project.scripts entry points and argparse, so users can run it by name after pip install. | 2026-12-14 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/124) |
 | Python Core (Beginner to Advanced) | Write a pyproject.toml, build a wheel and sdist, and install your package locally (editable) — the modern, standardized way to package Python. | 2026-12-13 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/121) |
 | Python Core (Beginner to Advanced) | Organize modules into an installable package with a src layout, __init__.py, and a clean public API, learning how real Python projects are structured. | 2026-12-13 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/119) |
 | Python Core (Beginner to Advanced) | Split a script into multiple modules and learn how Python's import system works: import vs from-import, absolute vs relative imports, __name__, and how sys.path resolves modules. | 2026-12-13 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/118) |
 | Python Core (Beginner to Advanced) | Implement Strategy, Factory, and a Pythonic Singleton/registry, learning how Python's first-class functions and modules simplify classic OO patterns. | 2026-12-12 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/117) |
-| Python Core (Beginner to Advanced) | Model a Car built from an Engine, Wheels, and a Logger to learn composition, delegation, and dependency injection — and when they beat inheritance. | 2026-12-12 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/115) |
 
 ## How This Profile Is Verified
 
