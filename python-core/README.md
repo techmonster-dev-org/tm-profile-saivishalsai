@@ -4,7 +4,7 @@
 
 ## Progress
 
-[██████░░░░░░░░░░░░░░] 29%   (14 of 48 projects completed)
+[██████░░░░░░░░░░░░░░] 31%   (15 of 48 projects completed)
 
 ## Language Fundamentals
 
@@ -65,9 +65,9 @@
 | Write custom context managers with both __enter__/__exit__ and contextlib.contextmanager (a timer, a temporary-directory, a DB-like transaction) to master guaranteed setup/teardown. | ⬜ Not started | ❌ Failed | 2026-11-28 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/61) |
 | Replace print debugging with the logging module: levels, loggers, handlers, formatters, and writing to console and file with structured output. | ⬜ Not started | ⚠️ Unverified | 2026-11-29 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/65) |
 | Build a log/text extractor with the re module: patterns, groups, named groups, substitution, and compiled patterns, learning when regex is the right tool and when it isn't. | ⬜ Not started | ⚠️ Unverified | 2026-11-29 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/64) |
-| Build a small scheduling/age calculator to master datetime, timedelta, parsing/formatting, and the critical difference between naive and timezone-aware datetimes. | ⬜ Not started | ⚠️ Unverified | 2026-11-29 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/63) |
+| Build a small scheduling/age calculator to master datetime, timedelta, parsing/formatting, and the critical difference between naive and timezone-aware datetimes. | ⏳ Needs work | ⚠️ Unverified | 2026-12-14 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/127) |
 | Run external commands with subprocess and interact with the environment via os/shutil, learning safe argument passing, capturing output, exit codes, and avoiding shell-injection. | ⬜ Not started | ⚠️ Unverified | 2026-11-29 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/66) |
-| Read, write, and convert between JSON and CSV with the standard library, handling nested data, types, and the quirks of each format. | ⬜ Not started | ⚠️ Unverified | 2026-11-28 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/62) |
+| Read, write, and convert between JSON and CSV with the standard library, handling nested data, types, and the quirks of each format. | ✅ Pass | ✅ Verified | 2026-12-14 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/126) |
 | Build a file-organizing tool using pathlib to read, write, move, and inspect files and directories the modern way, learning paths, encodings, and safe I/O. | ⏳ Needs work | ⚠️ Unverified | 2026-12-14 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/125) |
 
 ## Concurrency, Performance & Testing
