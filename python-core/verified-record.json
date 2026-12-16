@@ -51,9 +51,9 @@
     "Modules, Packaging & Environments",
     "Concurrency, Performance & Testing"
   ],
-  "generatedAt": "2026-12-16T00:20:25.8207827Z",
+  "generatedAt": "2026-12-16T00:34:24.3467043Z",
   "verifiedBy": "techmonster-dev",
-  "progressPct": 35,
+  "progressPct": 42,
   "status": "on-track",
   "projects": [
     {
@@ -225,6 +225,36 @@
       "reviewedAt": "2026-12-16T00:20:02.8147843Z",
       "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
       "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/132"
+    },
+    {
+      "project": "Use multiprocessing to parallelize CPU-bound work across cores, learning processes vs threads, Pool/map, and the cost of inter-process communication.",
+      "phase": "phase-6-concurrency-perf-test",
+      "phaseTitle": "Concurrency, Performance & Testing",
+      "score": "pass",
+      "understanding": "verified",
+      "reviewedAt": "2026-12-16T00:31:57.5532811Z",
+      "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
+      "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/133"
+    },
+    {
+      "project": "Learn async/await, coroutines, and the event loop by building an async program, understanding how single-threaded concurrency handles many I/O operations.",
+      "phase": "phase-6-concurrency-perf-test",
+      "phaseTitle": "Concurrency, Performance & Testing",
+      "score": "pass",
+      "understanding": "verified",
+      "reviewedAt": "2026-12-16T00:33:02.1705089Z",
+      "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
+      "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/134"
+    },
+    {
+      "project": "Build a concurrent async fetcher with tasks, gather, timeouts, semaphores for rate-limiting, and error handling — the patterns real async code uses.",
+      "phase": "phase-6-concurrency-perf-test",
+      "phaseTitle": "Concurrency, Performance & Testing",
+      "score": "pass",
+      "understanding": "verified",
+      "reviewedAt": "2026-12-16T00:34:06.641837Z",
+      "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
+      "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/135"
     }
   ]
 }
