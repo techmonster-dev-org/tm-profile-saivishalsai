@@ -4,7 +4,7 @@
 
 ## Progress
 
-[███████░░░░░░░░░░░░░] 35%   (17 of 48 projects completed)
+[████████░░░░░░░░░░░░] 42%   (20 of 48 projects completed)
 
 ## Language Fundamentals
 
@@ -74,15 +74,15 @@
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Learn async/await, coroutines, and the event loop by building an async program, understanding how single-threaded concurrency handles many I/O operations. | ⬜ Not started | ⚠️ Unverified | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/70) |
+| Learn async/await, coroutines, and the event loop by building an async program, understanding how single-threaded concurrency handles many I/O operations. | ✅ Pass | ✅ Verified | 2026-12-16 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/134) |
 | Isolate external dependencies with unittest.mock (patch, Mock, monkeypatch) and measure test thoroughness with coverage, learning to test code that talks to networks, time, or files. | ⬜ Not started | ⚠️ Unverified | 2026-12-01 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/76) |
 | Measure performance with timeit and cProfile, find the real bottleneck, and optimize it with data-driven changes (better algorithms/data structures, caching), avoiding premature optimization. | ⬜ Not started | ❌ Failed | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/73) |
 | Use pytest fixtures for reusable setup/teardown and parametrize to run one test across many inputs, keeping tests DRY and thorough. | ⬜ Not started | ❌ Failed | 2026-12-01 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/75) |
 | Use ThreadPoolExecutor and ProcessPoolExecutor for a unified, high-level pool API, learning futures, executor.map, as_completed, and choosing the right pool. | ⬜ Not started | ⚠️ Unverified | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/72) |
 | Speed up I/O-bound work with threads and learn why the GIL means threads help I/O but not CPU-bound code, plus thread safety with locks. | ✅ Pass | ✅ Verified | 2026-12-16 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/132) |
-| Use multiprocessing to parallelize CPU-bound work across cores, learning processes vs threads, Pool/map, and the cost of inter-process communication. | ⬜ Not started | ❌ Failed | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/69) |
+| Use multiprocessing to parallelize CPU-bound work across cores, learning processes vs threads, Pool/map, and the cost of inter-process communication. | ✅ Pass | ✅ Verified | 2026-12-16 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/133) |
 | Write your first automated test suite with pytest: test functions, plain assert, testing for exceptions, and structuring tests so they run from one command. | ⬜ Not started | ❌ Failed | 2026-12-01 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/74) |
-| Build a concurrent async fetcher with tasks, gather, timeouts, semaphores for rate-limiting, and error handling — the patterns real async code uses. | ⬜ Not started | ⚠️ Unverified | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/71) |
+| Build a concurrent async fetcher with tasks, gather, timeouts, semaphores for rate-limiting, and error handling — the patterns real async code uses. | ✅ Pass | ✅ Verified | 2026-12-16 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/135) |
 
 ---
 *Machine-readable proof with commit SHA anchors: [verified-record.json](./verified-record.json)*
