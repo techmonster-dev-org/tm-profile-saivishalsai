@@ -1,12 +1,12 @@
 # saivishalsai — Verified Developer Profile
 
-> Certified by TechMonster · Profile updated 2026-12-15
+> Certified by TechMonster · Profile updated 2026-12-16
 
 ## Tracks
 
 | Track | Progress | Status | Detail |
 |---|---|---|---|
-| Python Core (Beginner to Advanced) | [█████░░░░░░░░░░] 31% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
+| Python Core (Beginner to Advanced) | [█████░░░░░░░░░░] 35% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
 | Frontend Engineering | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./frontend/README.md) |
 | Frontend Advanced — Next.js | [░░░░░░░░░░░░░░░] 0% | 🟡 Needs a Nudge | [→ Full breakdown](./frontend-advanced/README.md) |
 | C & Systems Programming (Zero to the Kernel) | [█████░░░░░░░░░░] 35% | 🔵 On Track | [→ Full breakdown](./c-systems/README.md) |
@@ -17,11 +17,11 @@
 
 | Track | Project | Reviewed | |
 |---|---|---|---|
+| Python Core (Beginner to Advanced) | Speed up I/O-bound work with threads and learn why the GIL means threads help I/O but not CPU-bound code, plus thread safety with locks. | 2026-12-16 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/132) |
+| Python Core (Beginner to Advanced) | Build a log/text extractor with the re module: patterns, groups, named groups, substitution, and compiled patterns, learning when regex is the right tool and when it isn't. | 2026-12-16 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/130) |
 | Python Core (Beginner to Advanced) | Read, write, and convert between JSON and CSV with the standard library, handling nested data, types, and the quirks of each format. | 2026-12-14 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/126) |
 | Python Core (Beginner to Advanced) | Turn your package into an installable command-line tool using project.scripts entry points and argparse, so users can run it by name after pip install. | 2026-12-14 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/124) |
 | Python Core (Beginner to Advanced) | Write a pyproject.toml, build a wheel and sdist, and install your package locally (editable) — the modern, standardized way to package Python. | 2026-12-13 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/121) |
-| Python Core (Beginner to Advanced) | Organize modules into an installable package with a src layout, __init__.py, and a clean public API, learning how real Python projects are structured. | 2026-12-13 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/119) |
-| Python Core (Beginner to Advanced) | Split a script into multiple modules and learn how Python's import system works: import vs from-import, absolute vs relative imports, __name__, and how sys.path resolves modules. | 2026-12-13 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/118) |
 
 ## How This Profile Is Verified
 
