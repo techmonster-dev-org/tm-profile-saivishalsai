@@ -1,24 +1,24 @@
 # Python Core (Beginner to Advanced) — Full Track Record
 
-**saivishalsai** · [← Back to profile](../README.md) · Updated 2026-12-15
+**saivishalsai** · [← Back to profile](../README.md) · Updated 2026-12-16
 
 ## Progress
 
-[██████░░░░░░░░░░░░░░] 31%   (15 of 48 projects completed)
+[███████░░░░░░░░░░░░░] 35%   (17 of 48 projects completed)
 
 ## Language Fundamentals
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Build a small library of text utilities (slugify, word count, title-case, reverse, palindrome check) to master Python strings, slicing, methods, and f-string formatting. | ⏳ Needs work | ⚠️ Unverified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/95) |
-| Build a guess-the-number game with hints, attempt limits, and replay to master numbers, the random module, comparison operators, and while loops. | ⏳ Needs work | ⚠️ Unverified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/96) |
-| Implement classic exercises (FizzBuzz, a multiplication table, a simple text menu with match/case, and prime detection) to master conditionals, loops, and structural pattern matching. | ✅ Pass | ✅ Verified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/98) |
-| Build an interactive command-line unit converter to learn Python's core types, type conversion, functions, conditionals, loops, and exception handling. | ✅ Pass | ✅ Verified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/94) |
-| Build a reusable validation layer with custom exceptions to master try/except/else/finally, exception hierarchy, raising and chaining, and the EAFP vs LBYL styles. | ⏳ Needs work | ⚠️ Unverified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/107) |
-| Build an in-memory to-do manager with add/list/complete/remove to master Python lists, tuples, indexing, iteration, and mutation vs immutability. | ✅ Pass | ✅ Verified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/106) |
 | Build a searchable contact book to master dictionaries (key/value lookup), sets (uniqueness and membership), and why hashing makes them fast. | ✅ Pass | ✅ Verified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/97) |
-| Build a small statistics toolkit to master function parameters, default arguments, *args/**kwargs, multiple return values, scope, and the mutable-default-argument trap. | ⏳ Needs work | ⚠️ Unverified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/99) |
+| Build an in-memory to-do manager with add/list/complete/remove to master Python lists, tuples, indexing, iteration, and mutation vs immutability. | ✅ Pass | ✅ Verified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/106) |
 | Clean a messy list of records using list, dict, and set comprehensions, learning when a comprehension improves clarity and when it hurts it. | ⏳ Needs work | ⚠️ Unverified | 2026-12-05 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/80) |
+| Build a guess-the-number game with hints, attempt limits, and replay to master numbers, the random module, comparison operators, and while loops. | ⏳ Needs work | ⚠️ Unverified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/96) |
+| Build a small library of text utilities (slugify, word count, title-case, reverse, palindrome check) to master Python strings, slicing, methods, and f-string formatting. | ⏳ Needs work | ⚠️ Unverified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/95) |
+| Build a small statistics toolkit to master function parameters, default arguments, *args/**kwargs, multiple return values, scope, and the mutable-default-argument trap. | ⏳ Needs work | ⚠️ Unverified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/99) |
+| Implement classic exercises (FizzBuzz, a multiplication table, a simple text menu with match/case, and prime detection) to master conditionals, loops, and structural pattern matching. | ✅ Pass | ✅ Verified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/98) |
+| Build a reusable validation layer with custom exceptions to master try/except/else/finally, exception hierarchy, raising and chaining, and the EAFP vs LBYL styles. | ⏳ Needs work | ⚠️ Unverified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/107) |
+| Build an interactive command-line unit converter to learn Python's core types, type conversion, functions, conditionals, loops, and exception handling. | ✅ Pass | ✅ Verified | 2026-12-09 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/94) |
 
 ## Idiomatic & Functional Python
 
@@ -29,60 +29,60 @@
 | Build configurable function factories and pipelines to master closures, functions as values, higher-order functions, and lambda — the foundation under decorators and callbacks. | ⏳ Needs work | ⚠️ Unverified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/108) |
 | Build timing, caching, and retry decorators to learn how functions wrap other functions, why functools.wraps matters, and how decorators with arguments work. | ✅ Pass | ✅ Verified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/102) |
 | Process data with map, filter, functools.reduce, functools.partial, and the operator module — and learn when these beat a comprehension and when they don't. | ✅ Pass | ✅ Verified | 2026-12-06 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/88) |
+| Add complete type hints to a small module and verify them with mypy: built-in generics, Optional/Union, type aliases, Protocols, and Generics. | ⏳ Needs work | ⚠️ Unverified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/105) |
 | Build a lazy log-file reader and number streams using the iterator protocol and generator functions with yield, learning lazy evaluation and memory efficiency. | ⏳ Needs work | ⚠️ Unverified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/101) |
 | Build a CSV row transformer to master tuple/dict unpacking, starred assignment, zip, enumerate, and dict merging — the idioms that make Python code concise. | ⏳ Needs work | ⚠️ Unverified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/100) |
-| Add complete type hints to a small module and verify them with mypy: built-in generics, Optional/Union, type aliases, Protocols, and Generics. | ⏳ Needs work | ⚠️ Unverified | 2026-12-10 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/105) |
 
 ## Object-Oriented Python & Design
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Add alternative constructors and utility methods to a Date/Color class to learn @classmethod, @staticmethod, and how they differ from instance methods. | ⏳ Needs work | ⚠️ Unverified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/116) |
-| Implement Strategy, Factory, and a Pythonic Singleton/registry, learning how Python's first-class functions and modules simplify classic OO patterns. | ✅ Pass | ✅ Verified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/117) |
-| Use @property, setters, and computed attributes to enforce invariants and expose a clean interface, learning Python's convention-based encapsulation. | ⏳ Needs work | ⚠️ Unverified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/113) |
-| Model a shape hierarchy to learn inheritance, method overriding, super(), and how Python resolves methods across multiple base classes (the MRO). | ⏳ Needs work | ⚠️ Unverified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/112) |
-| Build a Vector and a Money class implementing __repr__/__str__, __eq__/__hash__, __add__, comparison, and __len__ to learn how Python's data model makes objects behave like built-ins. | ⏳ Needs work | ⚠️ Unverified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/111) |
-| Define a payment-processor interface with abc.ABC and @abstractmethod so subclasses are forced to implement required methods, learning interface-based design. | ⏳ Needs work | ⚠️ Unverified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/114) |
 | Model a Car built from an Engine, Wheels, and a Logger to learn composition, delegation, and dependency injection — and when they beat inheritance. | ✅ Pass | ✅ Verified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/115) |
+| Implement Strategy, Factory, and a Pythonic Singleton/registry, learning how Python's first-class functions and modules simplify classic OO patterns. | ✅ Pass | ✅ Verified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/117) |
 | Model a bank account with classes to learn __init__, instance vs class attributes, methods, and the role of self. | ✅ Pass | ✅ Verified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/110) |
+| Define a payment-processor interface with abc.ABC and @abstractmethod so subclasses are forced to implement required methods, learning interface-based design. | ⏳ Needs work | ⚠️ Unverified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/114) |
+| Model a shape hierarchy to learn inheritance, method overriding, super(), and how Python resolves methods across multiple base classes (the MRO). | ⏳ Needs work | ⚠️ Unverified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/112) |
+| Add alternative constructors and utility methods to a Date/Color class to learn @classmethod, @staticmethod, and how they differ from instance methods. | ⏳ Needs work | ⚠️ Unverified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/116) |
+| Use @property, setters, and computed attributes to enforce invariants and expose a clean interface, learning Python's convention-based encapsulation. | ⏳ Needs work | ⚠️ Unverified | 2026-12-12 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/113) |
+| Build a Vector and a Money class implementing __repr__/__str__, __eq__/__hash__, __add__, comparison, and __len__ to learn how Python's data model makes objects behave like built-ins. | ⏳ Needs work | ⚠️ Unverified | 2026-12-11 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/111) |
 
 ## Modules, Packaging & Environments
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Organize modules into an installable package with a src layout, __init__.py, and a clean public API, learning how real Python projects are structured. | ✅ Pass | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/119) |
-| Use a modern tool (uv or Poetry) to resolve, lock, and reproduce dependencies, learning version constraints, lockfiles, and how dependency resolution handles conflicts. | ⏳ Needs work | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/123) |
 | Write a pyproject.toml, build a wheel and sdist, and install your package locally (editable) — the modern, standardized way to package Python. | ✅ Pass | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/121) |
-| Create isolated environments with venv, install and pin dependencies with pip and requirements.txt, and learn why isolation and reproducibility matter. | ⏳ Needs work | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/120) |
-| Turn your package into an installable command-line tool using project.scripts entry points and argparse, so users can run it by name after pip install. | ✅ Pass | ✅ Verified | 2026-12-14 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/124) |
 | Split a script into multiple modules and learn how Python's import system works: import vs from-import, absolute vs relative imports, __name__, and how sys.path resolves modules. | ✅ Pass | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/118) |
+| Create isolated environments with venv, install and pin dependencies with pip and requirements.txt, and learn why isolation and reproducibility matter. | ⏳ Needs work | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/120) |
 | Publish your package to TestPyPI with twine, then install it back with pip — the full release loop, practiced safely on the test index. | ⏳ Needs work | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/122) |
+| Organize modules into an installable package with a src layout, __init__.py, and a clean public API, learning how real Python projects are structured. | ✅ Pass | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/119) |
+| Turn your package into an installable command-line tool using project.scripts entry points and argparse, so users can run it by name after pip install. | ✅ Pass | ✅ Verified | 2026-12-14 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/124) |
+| Use a modern tool (uv or Poetry) to resolve, lock, and reproduce dependencies, learning version constraints, lockfiles, and how dependency resolution handles conflicts. | ⏳ Needs work | ✅ Verified | 2026-12-13 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/123) |
 
 ## Standard Library & I/O
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Replace print debugging with the logging module: levels, loggers, handlers, formatters, and writing to console and file with structured output. | ⏳ Needs work | ✅ Verified | 2026-12-15 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/129) |
-| Run external commands with subprocess and interact with the environment via os/shutil, learning safe argument passing, capturing output, exit codes, and avoiding shell-injection. | ⬜ Not started | ⚠️ Unverified | 2026-11-29 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/66) |
+| Build a log/text extractor with the re module: patterns, groups, named groups, substitution, and compiled patterns, learning when regex is the right tool and when it isn't. | ✅ Pass | ✅ Verified | 2026-12-16 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/130) |
+| Build a small scheduling/age calculator to master datetime, timedelta, parsing/formatting, and the critical difference between naive and timezone-aware datetimes. | ⏳ Needs work | ⚠️ Unverified | 2026-12-14 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/127) |
 | Read, write, and convert between JSON and CSV with the standard library, handling nested data, types, and the quirks of each format. | ✅ Pass | ✅ Verified | 2026-12-14 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/126) |
 | Write custom context managers with both __enter__/__exit__ and contextlib.contextmanager (a timer, a temporary-directory, a DB-like transaction) to master guaranteed setup/teardown. | ⏳ Needs work | ⚠️ Unverified | 2026-12-15 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/128) |
-| Build a log/text extractor with the re module: patterns, groups, named groups, substitution, and compiled patterns, learning when regex is the right tool and when it isn't. | ⬜ Not started | ⚠️ Unverified | 2026-11-29 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/64) |
-| Build a small scheduling/age calculator to master datetime, timedelta, parsing/formatting, and the critical difference between naive and timezone-aware datetimes. | ⏳ Needs work | ⚠️ Unverified | 2026-12-14 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/127) |
 | Build a file-organizing tool using pathlib to read, write, move, and inspect files and directories the modern way, learning paths, encodings, and safe I/O. | ⏳ Needs work | ⚠️ Unverified | 2026-12-14 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/125) |
+| Run external commands with subprocess and interact with the environment via os/shutil, learning safe argument passing, capturing output, exit codes, and avoiding shell-injection. | ⏳ Needs work | ⚠️ Unverified | 2026-12-16 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/131) |
+| Replace print debugging with the logging module: levels, loggers, handlers, formatters, and writing to console and file with structured output. | ⏳ Needs work | ✅ Verified | 2026-12-15 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/129) |
 
 ## Concurrency, Performance & Testing
 
 | Project | Score | Understanding | Reviewed | Feedback |
 |---|---|---|---|---|
-| Build a concurrent async fetcher with tasks, gather, timeouts, semaphores for rate-limiting, and error handling — the patterns real async code uses. | ⬜ Not started | ⚠️ Unverified | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/71) |
-| Speed up I/O-bound work with threads and learn why the GIL means threads help I/O but not CPU-bound code, plus thread safety with locks. | ⬜ Not started | ❌ Failed | 2026-11-29 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/67) |
-| Use multiprocessing to parallelize CPU-bound work across cores, learning processes vs threads, Pool/map, and the cost of inter-process communication. | ⬜ Not started | ❌ Failed | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/69) |
-| Write your first automated test suite with pytest: test functions, plain assert, testing for exceptions, and structuring tests so they run from one command. | ⬜ Not started | ❌ Failed | 2026-12-01 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/74) |
 | Learn async/await, coroutines, and the event loop by building an async program, understanding how single-threaded concurrency handles many I/O operations. | ⬜ Not started | ⚠️ Unverified | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/70) |
-| Measure performance with timeit and cProfile, find the real bottleneck, and optimize it with data-driven changes (better algorithms/data structures, caching), avoiding premature optimization. | ⬜ Not started | ❌ Failed | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/73) |
 | Isolate external dependencies with unittest.mock (patch, Mock, monkeypatch) and measure test thoroughness with coverage, learning to test code that talks to networks, time, or files. | ⬜ Not started | ⚠️ Unverified | 2026-12-01 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/76) |
+| Measure performance with timeit and cProfile, find the real bottleneck, and optimize it with data-driven changes (better algorithms/data structures, caching), avoiding premature optimization. | ⬜ Not started | ❌ Failed | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/73) |
 | Use pytest fixtures for reusable setup/teardown and parametrize to run one test across many inputs, keeping tests DRY and thorough. | ⬜ Not started | ❌ Failed | 2026-12-01 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/75) |
 | Use ThreadPoolExecutor and ProcessPoolExecutor for a unified, high-level pool API, learning futures, executor.map, as_completed, and choosing the right pool. | ⬜ Not started | ⚠️ Unverified | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/72) |
+| Speed up I/O-bound work with threads and learn why the GIL means threads help I/O but not CPU-bound code, plus thread safety with locks. | ✅ Pass | ✅ Verified | 2026-12-16 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/132) |
+| Use multiprocessing to parallelize CPU-bound work across cores, learning processes vs threads, Pool/map, and the cost of inter-process communication. | ⬜ Not started | ❌ Failed | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/69) |
+| Write your first automated test suite with pytest: test functions, plain assert, testing for exceptions, and structuring tests so they run from one command. | ⬜ Not started | ❌ Failed | 2026-12-01 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/74) |
+| Build a concurrent async fetcher with tasks, gather, timeouts, semaphores for rate-limiting, and error handling — the patterns real async code uses. | ⬜ Not started | ⚠️ Unverified | 2026-11-30 | [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/71) |
 
 ---
 *Machine-readable proof with commit SHA anchors: [verified-record.json](./verified-record.json)*
