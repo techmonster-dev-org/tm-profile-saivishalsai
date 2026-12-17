@@ -51,9 +51,9 @@
     "Concurrency, Performance & Testing",
     "Language Fundamentals"
   ],
-  "generatedAt": "2026-12-17T00:16:48.5378614Z",
+  "generatedAt": "2026-12-17T00:27:47.3347289Z",
   "verifiedBy": "techmonster-dev",
-  "progressPct": 44,
+  "progressPct": 46,
   "status": "on-track",
   "projects": [
     {
@@ -265,6 +265,16 @@
       "reviewedAt": "2026-12-17T00:14:19.9838936Z",
       "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
       "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/136"
+    },
+    {
+      "project": "Write your first automated test suite with pytest: test functions, plain assert, testing for exceptions, and structuring tests so they run from one command.",
+      "phase": "phase-6-concurrency-perf-test",
+      "phaseTitle": "Concurrency, Performance & Testing",
+      "score": "pass",
+      "understanding": "verified",
+      "reviewedAt": "2026-12-17T00:24:48.3973479Z",
+      "commitAnchor": "d7b327f588e6b399566d7262951e7d18a2553893",
+      "feedbackUrl": "https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/138"
     }
   ]
 }
