@@ -6,7 +6,7 @@
 
 | Track | Progress | Status | Detail |
 |---|---|---|---|
-| Python Core (Beginner to Advanced) | [███████░░░░░░░░] 44% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
+| Python Core (Beginner to Advanced) | [███████░░░░░░░░] 46% | 🔵 On Track | [→ Full breakdown](./python-core/README.md) |
 | Frontend Engineering | [░░░░░░░░░░░░░░░] 0% | 🔵 On Track | [→ Full breakdown](./frontend/README.md) |
 | Frontend Advanced — Next.js | [░░░░░░░░░░░░░░░] 0% | 🟡 Needs a Nudge | [→ Full breakdown](./frontend-advanced/README.md) |
 | C & Systems Programming (Zero to the Kernel) | [█████░░░░░░░░░░] 35% | 🔵 On Track | [→ Full breakdown](./c-systems/README.md) |
@@ -17,11 +17,11 @@
 
 | Track | Project | Reviewed | |
 |---|---|---|---|
+| Python Core (Beginner to Advanced) | Write your first automated test suite with pytest: test functions, plain assert, testing for exceptions, and structuring tests so they run from one command. | 2026-12-17 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/138) |
 | Python Core (Beginner to Advanced) | Use ThreadPoolExecutor and ProcessPoolExecutor for a unified, high-level pool API, learning futures, executor.map, as_completed, and choosing the right pool. | 2026-12-17 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/136) |
 | Python Core (Beginner to Advanced) | Build a concurrent async fetcher with tasks, gather, timeouts, semaphores for rate-limiting, and error handling — the patterns real async code uses. | 2026-12-16 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/135) |
 | Python Core (Beginner to Advanced) | Learn async/await, coroutines, and the event loop by building an async program, understanding how single-threaded concurrency handles many I/O operations. | 2026-12-16 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/134) |
 | Python Core (Beginner to Advanced) | Use multiprocessing to parallelize CPU-bound work across cores, learning processes vs threads, Pool/map, and the cost of inter-process communication. | 2026-12-16 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/133) |
-| Python Core (Beginner to Advanced) | Speed up I/O-bound work with threads and learn why the GIL means threads help I/O but not CPU-bound code, plus thread safety with locks. | 2026-12-16 | ✅ [→](https://github.com/techmonster-dev-org/tm-student-saivishalsai-python-core/issues/132) |
 
 ## How This Profile Is Verified
 
