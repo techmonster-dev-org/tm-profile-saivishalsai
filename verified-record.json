@@ -1,14 +1,14 @@
 {
   "student": "saivishalsai",
-  "generatedAt": "2026-12-17T00:27:46.5238778Z",
+  "generatedAt": "2026-12-18T00:19:36.5837471Z",
   "verifiedBy": "techmonster-dev",
   "tracks": [
     {
       "track": "python-core",
       "trackTitle": "Python Core (Beginner to Advanced)",
-      "progressPct": 46,
-      "status": "on-track",
-      "verifiedCount": 22,
+      "progressPct": 48,
+      "status": "stuck",
+      "verifiedCount": 23,
       "detailUrl": "./python-core/verified-record.json"
     },
     {
